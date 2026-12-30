@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "elitesquad",
+  "version": "${version}",
+  "name": "Elite Squad",
+  "description": "Элитный отряд: RPG-спутники с уровнями и приказами.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.elitesquad.EliteSquad"],
+    "client": ["com.elitesquad.client.EliteSquadClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
